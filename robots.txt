@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reference-g3897s.plcwin.xyz/sitemap.xml
